@@ -1,0 +1,9 @@
+.env
+*.pst
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+.pytest_cache/
+outlook_agent.db
